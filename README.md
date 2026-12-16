@@ -13,6 +13,29 @@ Analizar la información de los empleados para identificar patrones y caracterí
 - Horas extras y rotación.
 - Distribución de empleados por rango de edad.
 
+## Dataset
+
+Para el análisis se utilizó el dataset **IBM HR Analytics Employee Attrition & Performance**, publicado en Kaggle.
+
+| Característica | Detalle |
+|---|---|
+| Fuente | Kaggle |
+| Dataset | IBM HR Analytics Employee Attrition & Performance |
+| Registros | 1.470 |
+| Columnas | 35 |
+| Formato | CSV |
+| Archivo utilizado en el proyecto | `Empleados.csv` |
+
+**Fuente de datos:** [IBM HR Analytics Employee Attrition & Performance – Kaggle](https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset).
+
+El archivo original fue incorporado al proyecto con el nombre `Empleados.csv`. La base contiene datos de ejemplo/ficticios y se utiliza con fines educativos y de práctica; no corresponde a registros reales de empleados de una empresa.
+
+## Etapas del análisis
+
+1. **Exploración de datos con SQL Server:** revisé la estructura de la tabla `Empleados` y utilicé consultas SQL para explorar la información y obtener resultados agrupados por departamento, cargo, formación académica, salario, horas extras, rotación y edad.
+2. **Análisis y organización en Excel:** trabajé con los resultados para organizar indicadores y construir gráficos que permitieran comparar las distintas dimensiones de Recursos Humanos.
+3. **Visualización en Power BI:** desarrollé un dashboard interactivo para reunir los principales indicadores y facilitar la exploración de los resultados.
+
 ## Herramientas utilizadas
 
 - **SQL Server:** exploración y análisis de los datos mediante consultas SQL.
